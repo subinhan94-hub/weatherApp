@@ -1,0 +1,20 @@
+:root {
+    /* 색상 */
+    --color-weather-basin:#fff;
+    --color-weather-bottom:#1E5577;
+    /* 글자 */
+    --letter-spacing-weather:-0.06em;
+    /* 크기 */
+    --font-size-weather-xs:0.875em;
+    --font-size-weather-m:2em;
+    --font-size-weather-l:3.375em;
+    --width-size-weather-xs:15px;
+    --width-size-weather-s:27px;
+    --width-size-weather:402px;
+    --height-size-weather-s:14px;
+    --height-size-weather:874px;
+    /* 여백 */
+    --spacing-weather-xs:12px;
+    --spacing-weather-s:16px;
+    --spacing-weather-m:22px;
+}
